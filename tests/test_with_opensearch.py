@@ -34,7 +34,7 @@ def mock_aws_creds():
 def opensearch_container():
     # Spin up an Elasticsearch container using testcontainers
     with ElasticSearchContainer(
-        "docker.elastic.co/elasticsearch/elasticsearch:7.15.2"
+        "docker.elastic.co/elasticsearch/elasticsearch:7.17.29"
     ) as es_container:
         yield es_container
 
