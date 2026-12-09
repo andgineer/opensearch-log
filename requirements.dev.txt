@@ -233,7 +233,7 @@ snowballstemmer==2.2.0
     # via pydocstyle
 testcontainers==3.7.1
     # via -r requirements.dev.in
-toml==0.10.2
+tomli-w==1.2.0
     # via -r requirements.dev.in
 trove-classifiers==2023.11.29
     # via hatchling
