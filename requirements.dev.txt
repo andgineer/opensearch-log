@@ -198,6 +198,7 @@ pytokens==0.3.0
     # via black
 pyyaml==6.0.1
     # via
+    #   -r requirements.dev.in
     #   mkdocs
     #   pre-commit
     #   pymdown-extensions

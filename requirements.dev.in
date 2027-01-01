@@ -5,6 +5,7 @@ pytest
 moto>=5.0.0
 testcontainers
 pytest-cov
+pyyaml
 coveralls
 
 # lint

@@ -31,6 +31,16 @@ Run `source ./activate.sh` to set up the development environment. This creates a
 - `source ./activate.sh && make docs` - Preview English documentation
 - `source ./activate.sh && make docs-ru` - Preview Russian documentation
 
+### Releases
+- `source ./activate.sh && make ver-bug` / `make ver-feature` / `make ver-release` - Release the current commit (`DRY_RUN=1` only previews)
+- `source ./activate.sh && make version` - Show the current version
+
+**The Git tag `vX.Y.Z` is the version; no committed file holds it.** `make ver-*` tags the current
+pushed commit and pushes only the tag, so a release has no commit or test run of its own. The publish
+workflow looks up the CI run of that exact commit on the default branch, waits for it if needed, and
+publishes only if it passed. After a failed or cancelled run, rerun CI, then the failed publish job.
+Any other commit builds as `<last release>+g<hash>`, which PyPI refuses.
+
 ## Architecture
 
 The library provides Python logging handlers for sending logs to OpenSearch or AWS CloudWatch with JSON formatting and structured field support.
